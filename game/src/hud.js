@@ -59,9 +59,9 @@ export function drawHud(ctx, game, elapsedMs, stall) {
     text(ctx, `${open ? "✓" : "🔒"} ${label}`, x + 68, 30, 15, open ? "#7bf1a8" : "#cfe3ea");
   });
 
-  text(ctx, formatTime(elapsedMs), W - 24, 29, 28, "#f6ead2", "right", "700");
+  text(ctx, formatTime(elapsedMs), W - 42, 29, 28, "#f6ead2", "right", "700");
   if (game.hintsUsed > 0) {
-    text(ctx, `${game.hintsUsed} hint${game.hintsUsed === 1 ? "" : "s"}`, W - 24, 50, 12, "#9fb6bc", "right", "400");
+    text(ctx, `${game.hintsUsed} hint${game.hintsUsed === 1 ? "" : "s"}`, W - 42, 50, 12, "#9fb6bc", "right", "400");
   }
 
   // message bar
